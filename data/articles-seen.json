@@ -4073,6 +4073,55 @@
       "source": "pojie",
       "at": "2026-12-02T21:21:08.215Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-teams-pause-screen-sharing-2027.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-732ffe4910.md",
+      "title": "微软为 Microsoft Teams 开发暂停屏幕共享功能 预计 2027 年推出",
+      "source": "windiscover",
+      "at": "2026-12-04T00:53:21.262Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-engineer-explains-software-abuse-windows-explorer-notifications.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-2a542ef6f7.md",
+      "title": "微软前员工详解软件如何滥用Windows Explorer通知机制",
+      "source": "windiscover",
+      "at": "2026-12-04T00:53:21.263Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/visual-studio-2026-customization-options-update.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-visual-0e5d4617bb.md",
+      "title": "Visual Studio 2026 自定义设置选项迎来重大改进",
+      "source": "windiscover",
+      "at": "2026-12-04T00:53:21.263Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-intelligent-terminal-update-osc-7501-support.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-cd3c61ac27.md",
+      "title": "微软发布 Intelligent Terminal 新版本 新增 OSC 7501 状态标准支持",
+      "source": "windiscover",
+      "at": "2026-12-04T00:53:21.263Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-office-onedrive-autosave-mechanism.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-a1500b637d.md",
+      "title": "微软向 Office 推送 OneDrive 自动保存新机制 请留意云存储空间配额",
+      "source": "windiscover",
+      "at": "2026-12-04T00:53:21.263Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2140896-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2140896-1-1-e2d411b37b.md",
+      "title": "日常开发经常自用的Redis工具类",
+      "source": "pojie",
+      "at": "2026-12-04T00:53:21.264Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2140842-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2140842-1-1-d662487151.md",
+      "title": "iOS Scripting 家庭网络诊断工具 V1.1.1：TCP 并行检测与 SQLite 历史记录（附源码）",
+      "source": "pojie",
+      "at": "2026-12-04T00:53:21.264Z",
+      "mode": "full"
     }
   }
 }
