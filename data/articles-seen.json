@@ -4164,6 +4164,62 @@
       "source": "pojie",
       "at": "2026-12-05T07:24:17.447Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/open-source-windows-nvidia-driver-rust.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-open-s-af95ef385b.md",
+      "title": "基于 Rust 语言的开源 Nvidia Windows 驱动项目接近完成",
+      "source": "windiscover",
+      "at": "2026-12-06T07:11:18.237Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-copilot-code-windows-11-app-building.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-cc94c70827.md",
+      "title": "Microsoft 推出 Copilot Code 新功能 用户在 Windows 11 中可直接构建应用",
+      "source": "windiscover",
+      "at": "2026-12-06T07:11:18.237Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-emergency-windows-11-kb5130475-oobe-update.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-214932e77d.md",
+      "title": "微软为 Windows 11 推送紧急 OOBE 更新 KB5130475",
+      "source": "windiscover",
+      "at": "2026-12-06T07:11:18.238Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-copilot-usage-limits-chat-subscription-differences.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-54a68a53b3.md",
+      "title": "微软澄清 Microsoft Copilot 使用限制 含 Chat 功能及订阅差异",
+      "source": "windiscover",
+      "at": "2026-12-06T07:11:18.238Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2141331-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2141331-1-1-9db6f2a6c7.md",
+      "title": "自己写了个 B站投稿标签一键批量填写的浏览器小工具（Chrome/Edge）",
+      "source": "pojie",
+      "at": "2026-12-06T07:11:18.238Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2141314-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2141314-1-1-7dff6c291e.md",
+      "title": "原创wordpress主题适合AI创作者展示自己的作品和提示词",
+      "source": "pojie",
+      "at": "2026-12-06T07:11:18.238Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2141274-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2141274-1-1-dfc8ea8161.md",
+      "title": "python 写的学生成绩统计系统",
+      "source": "pojie",
+      "at": "2026-12-06T07:11:18.238Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2141222-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2141222-1-1-687207b826.md",
+      "title": "【篡改猴插件】超星学习通自动删除监测鼠标暂停功能的插件",
+      "source": "pojie",
+      "at": "2026-12-06T07:11:18.238Z",
+      "mode": "full"
     }
   }
 }
