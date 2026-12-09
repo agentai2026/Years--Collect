@@ -4304,6 +4304,62 @@
       "source": "pojie",
       "at": "2026-12-08T10:45:18.948Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-confirms-new-outlook-default-switching-policy-change.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-1e44a9c8b0.md",
+      "title": "微软确认New Outlook默认切换策略调整 取消自动迁移计划",
+      "source": "windiscover",
+      "at": "2026-12-09T11:00:14.200Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-warns-of-clickfix-campaign-targeting-crypto-users.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-eee72c83fb.md",
+      "title": "微软警告针对加密货币用户的ClickFix网络攻击",
+      "source": "windiscover",
+      "at": "2026-12-09T11:00:14.201Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-cve-2026-142748-aspnet-rce-patch.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-5bb5b6115c.md",
+      "title": "微软发布补丁修复ASP.NET CVSS 9.8分级远程代码执行漏洞",
+      "source": "windiscover",
+      "at": "2026-12-09T11:00:14.201Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-kb5135566-installation-failure-december-2026.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-4c5a0a8233.md",
+      "title": "Windows 11 2026 年 12 月累积更新 KB5135566 安装失败问题持续",
+      "source": "windiscover",
+      "at": "2026-12-09T11:00:14.201Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-onenote-web-dark-mode-2027.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-ad8a800937.md",
+      "title": "微软 OneNote 网页版即将推出暗模式，比桌面应用晚近八年",
+      "source": "windiscover",
+      "at": "2026-12-09T11:00:14.201Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2141781-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2141781-1-1-2d8cdc358d.md",
+      "title": "十字辅助线_工具箱",
+      "source": "pojie",
+      "at": "2026-12-09T11:00:14.201Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2141722-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2141722-1-1-9c15a40c98.md",
+      "title": "用 WebSocket 直连 Chrome 调试协议（CDP）：不装 Puppeteer 也做页面自动化",
+      "source": "pojie",
+      "at": "2026-12-09T11:00:14.202Z",
+      "mode": "full"
+    },
+    "https://itingnao.com/?source=3514&amp;unit=8041": {
+      "file": "digest-codernav-codernav-itingnao-com-source-3514-amp-un-569220df64.md",
+      "title": "导航精选 · NEW 听脑AI",
+      "source": "codernav",
+      "at": "2026-12-09T11:00:14.202Z",
+      "mode": "full"
     }
   }
 }
