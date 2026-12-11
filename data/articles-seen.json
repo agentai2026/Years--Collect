@@ -4367,6 +4367,55 @@
       "source": "pojie",
       "at": "2026-12-10T14:14:37.466Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-iis-flaw-nemesiis-exploitation-attempts.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-1f3d26064e.md",
+      "title": "微软 IIS 漏洞 NemesIIS 遭大规模利用攻击",
+      "source": "windiscover",
+      "at": "2026-12-11T14:49:52.475Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/github-data-breach-size-revised-4300-repositories.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-github-3a3c252ae0.md",
+      "title": "GitHub修订数据泄露规模 受影响存储库增至4,300个",
+      "source": "windiscover",
+      "at": "2026-12-11T14:49:52.475Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/unigetui-adds-microsoft-store-package-manager.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-uniget-9b2bde4354.md",
+      "title": "UniGetUI 新增独立 Microsoft Store 包管理器 解决WinGet无法识别的应用问题",
+      "source": "windiscover",
+      "at": "2026-12-11T14:49:52.475Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/examsoft-microsoft-net-vulnerability-outage.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-examso-947d1071ab.md",
+      "title": "ExamSoft 因微软 .NET 安全漏洞导致服务中断",
+      "source": "windiscover",
+      "at": "2026-12-11T14:49:52.475Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-oobe-it-admin-update-skip-control.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-577de93a39.md",
+      "title": "微软为 Windows 11 OOBE 新增 IT 管理员更新跳过控制功能",
+      "source": "windiscover",
+      "at": "2026-12-11T14:49:52.476Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142210-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142210-1-1-ad0bf7c271.md",
+      "title": "手机VR模拟播放器_CV版，2D视频左右分屏VR-Player",
+      "source": "pojie",
+      "at": "2026-12-11T14:49:52.476Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142100-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142100-1-1-9148cdfd49.md",
+      "title": "Windows更新暂停工具",
+      "source": "pojie",
+      "at": "2026-12-11T14:49:52.476Z",
+      "mode": "full"
     }
   }
 }
