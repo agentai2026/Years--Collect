@@ -4416,6 +4416,55 @@
       "source": "pojie",
       "at": "2026-12-11T14:49:52.476Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-task-manager-cpu-speed-bug.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-6cab5611bc.md",
+      "title": "微软确认 Windows 11 任务管理器显示 CPU 速度错误",
+      "source": "windiscover",
+      "at": "2026-12-12T14:38:05.063Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-releases-windows-11-out-of-band-updates-kb5143899-and-kb5143901.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-5f6bdc900a.md",
+      "title": "微软发布Windows 11 OOB累积更新KB5143899与KB5143901",
+      "source": "windiscover",
+      "at": "2026-12-12T14:38:05.063Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/hirens-bootcd-pe-2-0-release-supports-untpm-pcs.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-hirens-90ffbcbf7a.md",
+      "title": "Hiren’s BootCD PE 2.0.0 发布 全面重构支持无TPM设备运行",
+      "source": "windiscover",
+      "at": "2026-12-12T14:38:05.063Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-windows-11-new-wallpaper-collections.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-605f641466.md",
+      "title": "微软为 Windows 11 推出三套全新免费壁纸集合",
+      "source": "windiscover",
+      "at": "2026-12-12T14:38:05.064Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-365-office-users-report-unlicensed-auto-sign-outs-potential-fix-found.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-a647e08012.md",
+      "title": "Microsoft 365 Office用户报告意外自动登出，潜在修复方案被发现",
+      "source": "windiscover",
+      "at": "2026-12-12T14:38:05.064Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142271-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142271-1-1-b380eaca37.md",
+      "title": "热键坐标点击",
+      "source": "pojie",
+      "at": "2026-12-12T14:38:05.064Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142260-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142260-1-1-a1e26b5695.md",
+      "title": "局域网文件收发系统 V2.3",
+      "source": "pojie",
+      "at": "2026-12-12T14:38:05.064Z",
+      "mode": "full"
     }
   }
 }
