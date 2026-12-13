@@ -13,7 +13,7 @@
    "site": "https://github.com/fangkuia/XPTV/blob/fa82ceb50d5c1d8f197d970a3d9002179f8687b5/all.json",
    "source": "github",
    "http": 200,
-   "total": 76971,
+   "total": 77030,
    "tags": [
     "电影",
     "连续剧",
@@ -226,7 +226,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1368
+     "ms": 1132
     }
    ]
   },
@@ -240,7 +240,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-3",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 125093,
+   "total": 125102,
    "tags": [
     "受限内容",
     "电影",
@@ -467,7 +467,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 225
+     "ms": 368
     }
    ]
   },
@@ -481,7 +481,7 @@
    "site": "https://www.ziyuanzu.com/source/guangsuziyuanzhan-4",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 120802,
+   "total": 120860,
    "tags": [
     "电影",
     "电视剧",
@@ -687,7 +687,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 468
+     "ms": 446
     }
    ]
   },
@@ -701,7 +701,7 @@
    "site": "https://www.ziyuanzu.com/source/tianyingshiziyuanzhan-5",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 78277,
+   "total": 78283,
    "tags": [
     "受限内容",
     "电影",
@@ -928,7 +928,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 222
+     "ms": 294
     }
    ]
   },
@@ -942,7 +942,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-6",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 119892,
+   "total": 119950,
    "tags": [
     "电视剧",
     "电影",
@@ -1152,7 +1152,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 309
+     "ms": 963
     }
    ]
   },
@@ -1369,7 +1369,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 422
+     "ms": 459
     }
    ]
   },
@@ -1383,7 +1383,7 @@
    "site": "https://github.com/guxiangbin/tvbox2/blob/af0060bd52a2c4c20cd43d743ed7ec7f2f36d4aa/短剧.txt",
    "source": "github",
    "http": 200,
-   "total": 127167,
+   "total": 127219,
    "tags": [
     "受限内容",
     "电影",
@@ -1614,7 +1614,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 187
+     "ms": 250
     }
    ]
   },
@@ -1628,7 +1628,7 @@
    "site": "https://github.com/07751000/001github.io/blob/410c03197241f93ce0d0a9c295c4dd587b4d3d54/01.json",
    "source": "github",
    "http": 200,
-   "total": 175146,
+   "total": 175255,
    "tags": [
     "连续剧",
     "电影解说",
@@ -1838,7 +1838,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 709
+     "ms": 551
     }
    ]
   },
@@ -1852,7 +1852,7 @@
    "site": "https://github.com/swhtv/111/blob/6216896f655033f39a96933adabfd19cba24695c/fj.json",
    "source": "github",
    "http": 200,
-   "total": 119133,
+   "total": 119191,
    "tags": [
     "电视剧",
     "电影",
@@ -2062,7 +2062,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 343
+     "ms": 70
     }
    ]
   },
@@ -2076,7 +2076,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuan-18",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 127022,
+   "total": 127031,
    "tags": [
     "受限内容",
     "电影",
@@ -2303,7 +2303,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 243
+     "ms": 271
     }
    ]
   },
@@ -2317,7 +2317,7 @@
    "site": "https://www.ziyuanzu.com/source/suocaijizhan-21",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 151016,
+   "total": 151069,
    "tags": [
     "受限内容",
     "电影",
@@ -2546,7 +2546,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 310
+     "ms": 341
     }
    ]
   },
@@ -2560,7 +2560,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-22",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 120208,
+   "total": 120266,
    "tags": [
     "电影",
     "连续剧",
@@ -3011,7 +3011,7 @@
    "site": "https://www.ziyuanzu.com/source/suboziyuanzhan-28",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 120724,
+   "total": 120782,
    "tags": [
     "电影",
     "电视剧",
@@ -3218,7 +3218,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 936
+     "ms": 1075
     }
    ]
   },
@@ -3232,7 +3232,7 @@
    "site": "https://www.ziyuanzu.com/source/suboziyuanzhan-29",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 120724,
+   "total": 120782,
    "tags": [
     "电影",
     "电视剧",
@@ -3439,7 +3439,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 788
+     "ms": 673
     }
    ]
   },
@@ -3453,7 +3453,7 @@
    "site": "https://github.com/hd9211/maotv/blob/a80c244bdb2765c0c0aae73b7dcd72ae7faf71e5/cyys1.txt",
    "source": "github",
    "http": 200,
-   "total": 195702,
+   "total": 195772,
    "tags": [
     "受限内容",
     "无码专区",
@@ -3661,7 +3661,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 319
+     "ms": 806
     }
    ]
   },
@@ -3675,7 +3675,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-34",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 99556,
+   "total": 99569,
    "tags": [
     "连续剧"
    ],
@@ -3863,7 +3863,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 768
+     "ms": 1124
     }
    ]
   },
@@ -3877,7 +3877,7 @@
    "site": "https://www.ziyuanzu.com/source/jkunziyuanzhan-68",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 136816,
+   "total": 136875,
    "tags": [
     "受限内容",
     "中文字幕",
@@ -4070,7 +4070,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 345
+     "ms": 356
     }
    ]
   },
@@ -4084,7 +4084,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-36",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 93264,
+   "total": 93305,
    "tags": [
     "国产动漫",
     "日韩动漫",
@@ -4293,7 +4293,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 403
+     "ms": 429
     }
    ]
   },
@@ -4307,7 +4307,7 @@
    "site": "https://github.com/guxiangbin/tvbox2/blob/af0060bd52a2c4c20cd43d743ed7ec7f2f36d4aa/XXX1.txt",
    "source": "github",
    "http": 200,
-   "total": 342970,
+   "total": 343119,
    "tags": [
     "受限内容",
     "亚洲情色",
@@ -4508,7 +4508,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 888
+     "ms": 451
     }
    ]
   },
@@ -4719,7 +4719,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 851
+     "ms": 1065
     }
    ]
   },
@@ -4733,7 +4733,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-39",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 68031,
+   "total": 68033,
    "tags": [
     "电影",
     "连续剧",
@@ -4949,7 +4949,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 383
+     "ms": 232
     }
    ]
   },
@@ -4963,7 +4963,7 @@
    "site": "https://www.ziyuanzu.com/source/daxziyuanzhan-72",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 148485,
+   "total": 148576,
    "tags": [
     "受限内容",
     "视频一区",
@@ -5160,7 +5160,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 677
+     "ms": 419
     }
    ]
   },
@@ -5174,7 +5174,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-76",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 86272,
+   "total": 86322,
    "tags": [
     "受限内容",
     "国产自拍",
@@ -5375,7 +5375,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1013
+     "ms": 742
     }
    ]
   },
@@ -5389,7 +5389,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-48",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 106491,
+   "total": 106561,
    "tags": [
     "电影",
     "连续剧",
@@ -5590,7 +5590,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 604
+     "ms": 285
     }
    ]
   },
@@ -5780,7 +5780,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-51",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 231291,
+   "total": 231458,
    "tags": [
     "受限内容",
     "精品推荐",
@@ -5973,7 +5973,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 467
+     "ms": 136
     }
    ]
   },
@@ -5987,7 +5987,7 @@
    "site": "https://www.ziyuanzu.com/source/haoziyuanzhan-52",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 240854,
+   "total": 240924,
    "tags": [
     "受限内容",
     "制服丝袜",
@@ -6187,7 +6187,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 583
+     "ms": 574
     }
    ]
   },
@@ -6201,7 +6201,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-55",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 15136,
+   "total": 15156,
    "tags": [],
    "categories": [],
    "restricted": false,
@@ -6355,7 +6355,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 603
+     "ms": 734
     }
    ]
   },
@@ -6571,7 +6571,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 6847
+     "ms": 1320
     }
    ]
   },
@@ -6585,7 +6585,7 @@
    "site": "https://www.ziyuanzu.com/source/laoxziyuanzhan-58",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 231291,
+   "total": 231458,
    "tags": [
     "受限内容",
     "精品推荐",
@@ -6778,7 +6778,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 277
+     "ms": 279
     }
    ]
   },
@@ -6987,7 +6987,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 304
+     "ms": 274
     }
    ]
   },
@@ -7182,7 +7182,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 222
+     "ms": 243
     }
    ]
   },
@@ -7196,7 +7196,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-61",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 235344,
+   "total": 235414,
    "tags": [
     "受限内容",
     "国产自拍",
@@ -7396,7 +7396,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 753
+     "ms": 920
     }
    ]
   },
@@ -7814,7 +7814,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 569
+     "ms": 398
     }
    ]
   },
@@ -7827,7 +7827,7 @@
    "domain": "hsckzy888.com",
    "site": "https://www.ziyuanzu.com/source/cangkuziyuan-65",
    "source": "ziyuanzu.com",
-   "http": 200,
+   "http": 523,
    "total": 72395,
    "tags": [
     "受限内容",
@@ -8031,8 +8031,8 @@
     },
     {
      "date": "2026-12-13",
-     "ok": true,
-     "ms": 426
+     "ok": false,
+     "ms": null
     }
    ]
   },
@@ -8046,7 +8046,7 @@
    "site": "https://github.com/lubin776/0/blob/c82f1ffc0947a9072385d5213347e3028998fcfe/tvbox/18c",
    "source": "github",
    "http": 200,
-   "total": 105974,
+   "total": 105986,
    "tags": [
     "受限内容",
     "中文字幕",
@@ -8238,7 +8238,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 606
+     "ms": 812
     }
    ]
   },
@@ -8742,7 +8742,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 254
+     "ms": 323
     }
    ]
   },
@@ -10113,7 +10113,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-96",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 58870,
+   "total": 58909,
    "tags": [
     "受限内容",
     "采集教程",
@@ -10309,7 +10309,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 300
+     "ms": 208
     }
    ]
   },
@@ -10323,7 +10323,7 @@
    "site": "https://www.ziyuanzu.com/source/daziyuanzhan-14",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 127020,
+   "total": 127029,
    "tags": [
     "受限内容",
     "电影",
@@ -10550,7 +10550,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 255
+     "ms": 350
     }
    ]
   },
@@ -10564,7 +10564,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-25",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 119726,
+   "total": 119784,
    "tags": [
     "电视剧",
     "电影",
@@ -10770,7 +10770,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 574
+     "ms": 299
     }
    ]
   },
@@ -10784,7 +10784,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-31",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 120787,
+   "total": 120845,
    "tags": [
     "电视剧",
     "电影",
@@ -10990,7 +10990,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 123
+     "ms": 127
     }
    ]
   },
@@ -11004,7 +11004,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-46",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 157093,
+   "total": 157102,
    "tags": [
     "受限内容",
     "视频1区",
@@ -11177,7 +11177,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1085
+     "ms": 830
     }
    ]
   },
@@ -11191,7 +11191,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-47",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 268126,
+   "total": 268279,
    "tags": [
     "受限内容",
     "精品推荐",
@@ -11415,7 +11415,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 299
+     "ms": 303
     }
    ]
   },
@@ -11681,7 +11681,7 @@
    "site": "https://www.ziyuanzu.com/source/baiziyuanzhan-94",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 24587,
+   "total": 24589,
    "tags": [],
    "categories": [],
    "restricted": false,
@@ -11835,7 +11835,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 193
+     "ms": 336
     }
    ]
   },
@@ -11849,7 +11849,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-95",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 25880,
+   "total": 25882,
    "tags": [
     "受限内容"
    ],
@@ -12005,7 +12005,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 242
+     "ms": 322
     }
    ]
   },
@@ -12019,7 +12019,7 @@
    "site": "https://www.ziyuanzu.com/source/avziyuanzhan-97",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 24753,
+   "total": 24755,
    "tags": [
     "受限内容"
    ],
@@ -12175,7 +12175,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 372
+     "ms": 226
     }
    ]
   },
@@ -12189,7 +12189,7 @@
    "site": "https://www.ziyuanzu.com/source/xshuijiziyuanzhan-98",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 24593,
+   "total": 24595,
    "tags": [],
    "categories": [],
    "restricted": false,
@@ -12343,7 +12343,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 240
+     "ms": 280
     }
    ]
   },
@@ -12357,7 +12357,7 @@
    "site": "https://www.ziyuanzu.com/source/xziyuanzhan-99",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 24915,
+   "total": 24917,
    "tags": [],
    "categories": [],
    "restricted": false,
@@ -12511,7 +12511,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 239
+     "ms": 745
     }
    ]
   },
@@ -12693,7 +12693,7 @@
    "site": "https://www.ziyuanzu.com/source/yiziyuanzhan-17",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 72290,
+   "total": 72331,
    "tags": [
     "电影",
     "连续剧",
@@ -12898,7 +12898,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 2883
+     "ms": 1216
     }
    ]
   },
@@ -12912,7 +12912,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-50",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 48190,
+   "total": 48229,
    "tags": [
     "受限内容",
     "国产专区",
@@ -13108,7 +13108,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 235
+     "ms": 212
     }
    ]
   },
@@ -13122,7 +13122,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-53",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 126883,
+   "total": 126892,
    "tags": [
     "受限内容",
     "视频一区",
@@ -13309,7 +13309,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1069
+     "ms": 781
     }
    ]
   },
@@ -13323,7 +13323,7 @@
    "site": "https://github.com/guxiangbin/tvbox2/blob/af0060bd52a2c4c20cd43d743ed7ec7f2f36d4aa/baip6.txt",
    "source": "github",
    "http": 200,
-   "total": 294545,
+   "total": 294698,
    "tags": [
     "受限内容",
     "国产情色",
@@ -13513,7 +13513,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 907
+     "ms": 1197
     }
    ]
   },
@@ -13884,7 +13884,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 268
+     "ms": 336
     }
    ]
   },
@@ -13898,7 +13898,7 @@
    "site": "https://github.com/qaz1371041/tvbox/blob/54c5a9af60216fa0b19f237d0922e24d3ab112a0/18.json",
    "source": "github",
    "http": 200,
-   "total": 71782,
+   "total": 71791,
    "tags": [
     "受限内容",
     "国产",
@@ -14087,7 +14087,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1019
+     "ms": 738
     }
    ]
   },
@@ -14101,7 +14101,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuan-19",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 34841,
+   "total": 34842,
    "tags": [
     "电影",
     "连续剧",
@@ -14316,7 +14316,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 831
+     "ms": 1034
     }
    ]
   },
@@ -14498,7 +14498,7 @@
    "site": "https://www.ziyuanzu.com/source/ziyuanzhan-24",
    "source": "ziyuanzu.com",
    "http": 200,
-   "total": 154880,
+   "total": 154957,
    "tags": [
     "电影",
     "连续剧",
@@ -14710,7 +14710,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1573
+     "ms": 2053
     }
    ]
   },
@@ -14919,7 +14919,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 451
+     "ms": 393
     }
    ]
   },
@@ -15130,7 +15130,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 443
+     "ms": 520
     }
    ]
   },
@@ -16012,7 +16012,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 173
+     "ms": 299
     }
    ]
   },
@@ -16256,7 +16256,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/244.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 90965,
+   "total": 90979,
    "tags": [
     "连续剧",
     "短剧",
@@ -16458,7 +16458,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 842
+     "ms": 518
     }
    ]
   },
@@ -16472,7 +16472,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/243.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 128954,
+   "total": 128957,
    "tags": [
     "受限内容",
     "电影",
@@ -16700,7 +16700,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 211
+     "ms": 397
     }
    ]
   },
@@ -16714,7 +16714,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/216.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 154880,
+   "total": 154957,
    "tags": [
     "电影",
     "连续剧",
@@ -16926,7 +16926,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1462
+     "ms": 1695
     }
    ]
   },
@@ -16940,7 +16940,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/236.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 127020,
+   "total": 127029,
    "tags": [
     "受限内容",
     "电影",
@@ -17167,7 +17167,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 290
+     "ms": 394
     }
    ]
   },
@@ -17181,7 +17181,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/235.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 126976,
+   "total": 126985,
    "tags": [
     "受限内容",
     "电影",
@@ -17408,7 +17408,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 185
+     "ms": 354
     }
    ]
   },
@@ -17422,7 +17422,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/233.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 105974,
+   "total": 105986,
    "tags": [
     "受限内容",
     "中文字幕",
@@ -17614,7 +17614,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 815
+     "ms": 834
     }
    ]
   },
@@ -17628,7 +17628,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/230.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 119726,
+   "total": 119784,
    "tags": [
     "电视剧",
     "电影",
@@ -17834,7 +17834,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 202
+     "ms": 150
     }
    ]
   },
@@ -17848,7 +17848,7 @@
    "site": "https://github.com/jishitang/Tool/blob/b01f046de1fca2ce1707c4aa93611e5aec42fe86/gat2/tvbox.txt",
    "source": "github",
    "http": 200,
-   "total": 72290,
+   "total": 72331,
    "tags": [
     "电影",
     "连续剧",
@@ -18053,7 +18053,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1069
+     "ms": 1212
     }
    ]
   },
@@ -18067,7 +18067,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/218.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 85576,
+   "total": 85578,
    "tags": [
     "连续剧"
    ],
@@ -18256,7 +18256,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1123
+     "ms": 1027
     }
    ]
   },
@@ -18495,7 +18495,7 @@
    "site": "https://github.com/shidahuilang/shuyuan-bak/blob/399cba926cbcbc029ff2376d7248b67bbca19f29/UZ.json",
    "source": "github",
    "http": 200,
-   "total": 92066,
+   "total": 92127,
    "tags": [
     "连续剧",
     "电影解说",
@@ -18693,7 +18693,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1508
+     "ms": 2815
     }
    ]
   },
@@ -19029,7 +19029,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 574
+     "ms": 540
     }
    ]
   },
@@ -19211,7 +19211,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/186.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 99556,
+   "total": 99569,
    "tags": [
     "连续剧"
    ],
@@ -19399,7 +19399,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1433
+     "ms": 2399
     }
    ]
   },
@@ -19413,7 +19413,7 @@
    "site": "https://github.com/libinghui123/tvbox/blob/aa8714ac8740061dcd934a31d60c5ffba50a2577/tvbox/lib/夜魔.txt",
    "source": "github",
    "http": 200,
-   "total": 119892,
+   "total": 119950,
    "tags": [
     "电视剧",
     "电影",
@@ -19623,7 +19623,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 579
+     "ms": 330
     }
    ]
   },
@@ -19637,7 +19637,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/166.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 76884,
+   "total": 76942,
    "tags": [
     "电影",
     "连续剧",
@@ -19850,7 +19850,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 416
+     "ms": 483
     }
    ]
   },
@@ -20262,7 +20262,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 672
+     "ms": 704
     }
    ]
   },
@@ -20276,7 +20276,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/147.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 282529,
+   "total": 282599,
    "tags": [
     "受限内容",
     "日韩无码",
@@ -20473,7 +20473,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 898
+     "ms": 1033
     }
    ]
   },
@@ -20487,7 +20487,7 @@
    "site": "https://github.com/liu673cn/xbb/blob/df208b25a21b9b3de67ebe6c81c550061b6bc3d5/b2.txt",
    "source": "github",
    "http": 200,
-   "total": 168279,
+   "total": 168281,
    "tags": [
     "连续剧",
     "电影解说",
@@ -20694,7 +20694,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 1051
+     "ms": 1793
     }
    ]
   },
@@ -20708,7 +20708,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/140.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 120834,
+   "total": 120892,
    "tags": [
     "电影",
     "电视剧",
@@ -20918,7 +20918,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 680
+     "ms": 576
     }
    ]
   },
@@ -20932,7 +20932,7 @@
    "site": "https://www.yszzq.com/ziyuan/api/127.html",
    "source": "yszzq.com",
    "http": 200,
-   "total": 62029,
+   "total": 62069,
    "tags": [
     "电影",
     "电视剧",
@@ -21122,7 +21122,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 126
+     "ms": 334
     }
    ]
   },
@@ -21136,7 +21136,7 @@
    "site": "https://github.com/heroaku/TVboxo/blob/42edfca812780525e95a1c1c2d97d6ed664e27a4/apit.json",
    "source": "github",
    "http": 200,
-   "total": 120208,
+   "total": 120266,
    "tags": [
     "电影",
     "连续剧",
@@ -21348,7 +21348,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 255
+     "ms": 229
     }
    ]
   },
@@ -21697,8 +21697,8 @@
    "domain": "cj.lziapi.com",
    "site": "https://github.com/liu673cn/bug/blob/7820ab8e94f060401f791a646df760404276098e/vod/xpg.txt",
    "source": "github",
-   "http": 0,
-   "total": 168255,
+   "http": 200,
+   "total": 168281,
    "tags": [
     "连续剧",
     "电影解说",
@@ -21904,8 +21904,8 @@
     },
     {
      "date": "2026-12-13",
-     "ok": false,
-     "ms": null
+     "ok": true,
+     "ms": 1078
     }
    ]
   },
@@ -22423,7 +22423,7 @@
    "site": "https://github.com/franksun1211/TVBOX/blob/e980b074353fea9ac54fd293980d2cfa6170960a/miaotv.txt",
    "source": "github",
    "http": 200,
-   "total": 62029,
+   "total": 62069,
    "tags": [
     "电影",
     "电视剧",
@@ -22613,7 +22613,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 231
+     "ms": 161
     }
    ]
   },
@@ -22795,7 +22795,7 @@
    "site": "https://github.com/liu673cn/box/blob/c8665453fc3665fa8d3124d6d9d91fcec4029e66/m.json",
    "source": "github",
    "http": 200,
-   "total": 151016,
+   "total": 151069,
    "tags": [
     "受限内容",
     "电影",
@@ -23024,7 +23024,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 276
+     "ms": 393
     }
    ]
   },
@@ -23542,7 +23542,7 @@
    "site": "https://github.com/Minerchu/dongguaTV/blob/6b898305740dd4b842cb27fe0b9533e68127cb7a/README.md",
    "source": "github",
    "http": 200,
-   "total": 99556,
+   "total": 99569,
    "tags": [
     "连续剧"
    ],
@@ -23730,7 +23730,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 409
+     "ms": 276
     }
    ]
   },
@@ -24416,7 +24416,7 @@
    "site": "https://github.com/c120487/00/blob/557e71b0753c5e6702023d683fa7d4fb7ab7bdd7/00sx.txt",
    "source": "github",
    "http": 200,
-   "total": 7767,
+   "total": 7770,
    "tags": [
     "受限内容",
     "教程"
@@ -24576,7 +24576,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 190
+     "ms": 143
     }
    ]
   },
@@ -24758,7 +24758,7 @@
    "site": "https://github.com/liu673cn/box/blob/c8665453fc3665fa8d3124d6d9d91fcec4029e66/m.json",
    "source": "github",
    "http": 200,
-   "total": 168279,
+   "total": 168281,
    "tags": [
     "连续剧",
     "电影解说",
@@ -24965,7 +24965,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 600
+     "ms": 782
     }
    ]
   },
@@ -25939,7 +25939,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 506
+     "ms": 401
     }
    ]
   },
@@ -27129,7 +27129,7 @@
    "site": "https://github.com/guxiangbin/tvbox2/blob/af0060bd52a2c4c20cd43d743ed7ec7f2f36d4aa/欧歌.txt",
    "source": "github",
    "http": 200,
-   "total": 168279,
+   "total": 168281,
    "tags": [
     "连续剧",
     "电影解说",
@@ -27336,7 +27336,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 964
+     "ms": 1380
     }
    ]
   },
@@ -28848,7 +28848,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 688
+     "ms": 675
     }
    ]
   },
@@ -29352,7 +29352,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 6804
+     "ms": 601
     }
    ]
   },
@@ -29366,7 +29366,7 @@
    "site": "https://github.com/niubihu1/tvbox-/blob/a432316c979224b10b64ecbf90ee7836a342b3ec/3.json",
    "source": "github",
    "http": 200,
-   "total": 175146,
+   "total": 175255,
    "tags": [],
    "categories": [],
    "restricted": false,
@@ -29520,7 +29520,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 727
+     "ms": 681
     }
    ]
   },
@@ -29870,7 +29870,7 @@
    "site": "https://github.com/guot55/yg/blob/d0879e44c351c7ede52709ae4194a0c1f692855f/jsm.json",
    "source": "github",
    "http": 200,
-   "total": 46169,
+   "total": 46183,
    "tags": [
     "电影",
     "电视剧",
@@ -30073,7 +30073,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 2228
+     "ms": 1925
     }
    ]
   },
@@ -31921,7 +31921,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 6214
+     "ms": 2884
     }
    ]
   },
@@ -32439,7 +32439,7 @@
    "site": "https://github.com/powerchh/mysite/blob/66e1c6746eb2eb4268f8b24faf52c6f46025f0e7/static/tv/tvbox.txt",
    "source": "github",
    "http": 200,
-   "total": 93264,
+   "total": 93305,
    "tags": [
     "国产动漫",
     "日韩动漫",
@@ -32648,7 +32648,7 @@
     {
      "date": "2026-12-13",
      "ok": true,
-     "ms": 513
+     "ms": 427
     }
    ]
   }
