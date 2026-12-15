@@ -4528,6 +4528,69 @@
       "source": "pojie",
       "at": "2026-12-14T13:47:58.694Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-windows-hotpatch-update-prevent-startup-error.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-5d8fc47dcf.md",
+      "title": "微软发布 Windows 热补丁更新 预防未报告的启动错误",
+      "source": "windiscover",
+      "at": "2026-12-15T19:23:04.712Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-windows-11-december-install-failure-patch-issue.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-d778eb8c94.md",
+      "title": "Microsoft 确认 Windows 11 12 月更新安装失败系前置补丁导致",
+      "source": "windiscover",
+      "at": "2026-12-15T19:23:04.712Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-power-platform-xslt-warning.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-1e78e4b8e6.md",
+      "title": "微软警告Power Platform因XSLT支持移除将失效",
+      "source": "windiscover",
+      "at": "2026-12-15T19:23:04.712Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-word-defined-terms-feature.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-7e35ff679c.md",
+      "title": "Microsoft Word 新增”定义术语”功能 提升长文档阅读效率",
+      "source": "windiscover",
+      "at": "2026-12-15T19:23:04.712Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-legacy-bios-support-terminated-insiders-channel-uefi-only.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-317b0db448.md",
+      "title": "微软终止Windows 11旧版BIOS支持，Insiders通道将仅适配UEFI固件",
+      "source": "windiscover",
+      "at": "2026-12-15T19:23:04.713Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142830-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142830-1-1-de38a5d320.md",
+      "title": "V Tab 微书签管理：Cloudflare 自托管书签导航站+浏览器扩展",
+      "source": "pojie",
+      "at": "2026-12-15T19:23:04.713Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142802-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142802-1-1-3d8bd46349.md",
+      "title": "AEGIS 加密算法库，极致速度，支持7种变体，无需CGO",
+      "source": "pojie",
+      "at": "2026-12-15T19:23:04.713Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142733-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142733-1-1-72ec2e3620.md",
+      "title": "[REA] vs [Craft Anything] 实测练手 - 开源项目给 AI 逆向工具出考卷",
+      "source": "pojie",
+      "at": "2026-12-15T19:23:04.713Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142729-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142729-1-1-2a552225b1.md",
+      "title": "从0构造PE文件不依赖IDE",
+      "source": "pojie",
+      "at": "2026-12-15T19:23:04.713Z",
+      "mode": "full"
     }
   }
 }
