@@ -4591,6 +4591,48 @@
       "source": "pojie",
       "at": "2026-12-15T19:23:04.713Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-future-mandatory-secure-boot-certificate-legacy-bios-removal.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-08c27bf30b.md",
+      "title": "微软确认未来Windows将强制要求Secure Boot证书并淘汰Legacy BIOS",
+      "source": "windiscover",
+      "at": "2026-12-16T11:39:30.374Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-classic-outlook-support-until-2035.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-61d6c10795.md",
+      "title": "微软宣布经典版 Outlook 支持延至 2035 年",
+      "source": "windiscover",
+      "at": "2026-12-16T11:39:30.374Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-clipchamp-video-time-line-voiceover-recording.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-9b8e39aa75.md",
+      "title": "Microsoft Clipchamp 将支持播放进度条同时录制旁白",
+      "source": "windiscover",
+      "at": "2026-12-16T11:39:30.375Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/trend-micro-data-breach-nemesiis-vulnerability.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-trend-6fa998bdba.md",
+      "title": "Trend Micro 因微软漏洞遭数据泄露 合作伙伴门户信息外泄",
+      "source": "windiscover",
+      "at": "2026-12-16T11:39:30.375Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/office-online-server-eol-security-guide.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-office-78079b873e.md",
+      "title": "Office Online Server 将于 2026 年底停止支持 微软发布安全过渡指南",
+      "source": "windiscover",
+      "at": "2026-12-16T11:39:30.375Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2142833-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2142833-1-1-4184c7edfc.md",
+      "title": "易语言源码 纯原生 Win32 GDI 实现 《坦克大战》小游戏",
+      "source": "pojie",
+      "at": "2026-12-16T11:39:30.375Z",
+      "mode": "full"
     }
   }
 }
