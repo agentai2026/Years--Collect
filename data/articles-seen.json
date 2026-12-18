@@ -4668,6 +4668,55 @@
       "source": "windiscover",
       "at": "2026-12-17T05:36:59.057Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-copilot-edge-browsing-history-access.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-bb5ef51bab.md",
+      "title": "微软允许Copilot在Edge中访问浏览历史记录",
+      "source": "windiscover",
+      "at": "2026-12-18T04:59:48.130Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-offers-mitigation-for-windows-11-update-install-failures.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-66b3ae6744.md",
+      "title": "微软提供 Windows 11 更新安装失败修复方案",
+      "source": "windiscover",
+      "at": "2026-12-18T04:59:48.130Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-365-profile-card-feature-removal.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-b1f5af7a18.md",
+      "title": "Microsoft 365 个人资料卡片将移除部分信息展示",
+      "source": "windiscover",
+      "at": "2026-12-18T04:59:48.131Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/vmware-workstation-pro-officially-supports-windows-11-26h2-with-security-fixes.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-vmware-5e8d6a4d98.md",
+      "title": "VMware Workstation Pro正式支持Windows 11 26H2，附带多项安全修复",
+      "source": "windiscover",
+      "at": "2026-12-18T04:59:48.131Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/surface-laptop-ultra-firmware-update-fix-unexpected-restarts.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-surfac-9c2fdfb4f5.md",
+      "title": "微软为 Surface Laptop Ultra 推送固件更新 修复意外重启问题",
+      "source": "windiscover",
+      "at": "2026-12-18T04:59:48.131Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2143100-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2143100-1-1-9d666cc3d8.md",
+      "title": "利用输入法储存手机/电脑等多端剪辑版内容",
+      "source": "pojie",
+      "at": "2026-12-18T04:59:48.131Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2143099-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2143099-1-1-a410885c37.md",
+      "title": "Web to Doc - 网页导出助手：快速将网页导出为Word文档",
+      "source": "pojie",
+      "at": "2026-12-18T04:59:48.132Z",
+      "mode": "full"
     }
   }
 }
