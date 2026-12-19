@@ -4717,6 +4717,55 @@
       "source": "pojie",
       "at": "2026-12-18T04:59:48.132Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-next-month-memory-optimization-update.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-b51abc4035.md",
+      "title": "微软确认 Windows 11 下月推出新一轮内存优化更新",
+      "source": "windiscover",
+      "at": "2026-12-19T04:53:50.573Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/sql-server-database-mail-exchange-auth-deprecation-2027.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-sql-se-cd2ec1f9ba.md",
+      "title": "SQL Server Database Mail 因认证策略变更将于 2027 年 3 月失效",
+      "source": "windiscover",
+      "at": "2026-12-19T04:53:50.574Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-outlook-ios-lock-screen-calendar-widget.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-081b9127ad.md",
+      "title": "微软为 Outlook iOS 推送 iPhone 锁屏日历小部件",
+      "source": "windiscover",
+      "at": "2026-12-19T04:53:50.574Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-defender-crash-bug-fixed-old-pcs.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-b1cb5139ae.md",
+      "title": "微软修复影响旧版 PC 的 Microsoft Defender 崩溃漏洞",
+      "source": "windiscover",
+      "at": "2026-12-19T04:53:50.574Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-copilot-openai-gpt-6-3-astra-model.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-4f42d3e897.md",
+      "title": "微软 Copilot 正式支持 OpenAI GPT-6.3 Astra 模型",
+      "source": "windiscover",
+      "at": "2026-12-19T04:53:50.575Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2143338-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2143338-1-1-97bc06063f.md",
+      "title": "油猴脚本优化电影天堂体验",
+      "source": "pojie",
+      "at": "2026-12-19T04:53:50.575Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2143237-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2143237-1-1-64eab50559.md",
+      "title": "Python自动获取可用IP并设置",
+      "source": "pojie",
+      "at": "2026-12-19T04:53:50.575Z",
+      "mode": "full"
     }
   }
 }
