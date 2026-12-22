@@ -4850,6 +4850,41 @@
       "source": "pojie",
       "at": "2026-12-21T05:13:33.833Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-insider-free-bliss-wallpapers.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-291ba81cb6.md",
+      "title": "微软为 Windows Insider 推出 Bliss 风格免费壁纸",
+      "source": "windiscover",
+      "at": "2026-12-22T06:29:48.728Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-linked-new-jersey-data-center-fined-2-million.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-a012ea0a15.md",
+      "title": "微软关联新泽西数据中心因违规被罚 200 万美元",
+      "source": "windiscover",
+      "at": "2026-12-22T06:29:48.729Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/italy-probe-microsoft-google-subscriptions-violation.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-italy-850c6b6d8a.md",
+      "title": "意大利监管机构调查微软谷歌订阅服务违规",
+      "source": "windiscover",
+      "at": "2026-12-22T06:29:48.729Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-windows-11-driver-quality-improvement.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-e908652279.md",
+      "title": "微软详解 Windows 11 近期驱动质量提升方案",
+      "source": "windiscover",
+      "at": "2026-12-22T06:29:48.729Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-fixes-windows-terminal-high-cpu-memory-leak.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-70d9b17be9.md",
+      "title": "微软修复 Windows Terminal 高 CPU 使用率与内存泄漏问题",
+      "source": "windiscover",
+      "at": "2026-12-22T06:29:48.729Z",
+      "mode": "full"
     }
   }
 }
