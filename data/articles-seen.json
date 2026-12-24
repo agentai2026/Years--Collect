@@ -4906,6 +4906,48 @@
       "source": "windiscover",
       "at": "2026-12-23T05:47:09.075Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-fixes-office-login-bug.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-07cd30d73c.md",
+      "title": "微软终于修复了导致 Office 用户频繁被登出的严重 Bug",
+      "source": "windiscover",
+      "at": "2026-12-24T05:50:21.470Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-gpt-ada-gpt-63-astra-claude-opus-56-ai-platforms.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-97e04e3005.md",
+      "title": "微软将 GPT-6.3 Astra、GPT-Ada 与 Claude Opus 5.6 接入 AI 平台",
+      "source": "windiscover",
+      "at": "2026-12-24T05:50:21.470Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/outlook-important-emails-marked-as-promotions-complaint.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-outloo-a888ef9107.md",
+      "title": "Microsoft Outlook 因自动标记重要邮件为”推广”遭用户强烈抗议",
+      "source": "windiscover",
+      "at": "2026-12-24T05:50:21.471Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/sharepoint-copilot-workflows-2027.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-sharep-7fde655023.md",
+      "title": "SharePoint 将于 2027 年初引入 Copilot 驱动的智能工作流",
+      "source": "windiscover",
+      "at": "2026-12-24T05:50:21.471Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/ios-27-bypasses-microsoft-defender-web-protection.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-ios-27-742b1b4ed1.md",
+      "title": "iOS 27存在漏洞允许网站绕过Microsoft Defender保护",
+      "source": "windiscover",
+      "at": "2026-12-24T05:50:21.471Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2143718-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2143718-1-1-cdcdbe5c0f.md",
+      "title": "证照总裁 V2.00 [V1.99已更新]",
+      "source": "pojie",
+      "at": "2026-12-24T05:50:21.471Z",
+      "mode": "full"
     }
   }
 }
