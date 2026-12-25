@@ -4948,6 +4948,55 @@
       "source": "pojie",
       "at": "2026-12-24T05:50:21.471Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/android-spyware-trucking-firms-call-hijack-cargo-theft.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-androi-ddbb31dbf5.md",
+      "title": "Android 间谍软件伪装货运应用 截获卡车公司通话助盗",
+      "source": "windiscover",
+      "at": "2026-12-25T05:41:19.583Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-ai-agents-build-new-windows-11-photos-app-ui.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-1debfe95e5.md",
+      "title": "微软揭秘利用 AI 代理构建全新 Windows 11 Photos 应用界面",
+      "source": "windiscover",
+      "at": "2026-12-25T05:41:19.584Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-unpatched-smb-flaw-windows-11-server-fix-development.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-919d4dd04c.md",
+      "title": "微软确认存在未修复 SMB 漏洞 影响 Windows 11 及 Server 系统",
+      "source": "windiscover",
+      "at": "2026-12-25T05:41:19.584Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-27h2-native-nvme-ssd-features.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-1c02519745.md",
+      "title": "微软为 Windows 11 27H2 引入原生 NVMe 支持及多项 SSD 优化功能",
+      "source": "windiscover",
+      "at": "2026-12-25T05:41:19.584Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2144336-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2144336-1-1-978890e751.md",
+      "title": "星穹雷霆·苍穹突击：纯 Win32 GDI 双缓冲自绘飞机大战（零第三方模块）",
+      "source": "pojie",
+      "at": "2026-12-25T05:41:19.584Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2144332-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2144332-1-1-3ddbc4eaa1.md",
+      "title": "微信语音提取转MP3工具",
+      "source": "pojie",
+      "at": "2026-12-25T05:41:19.584Z",
+      "mode": "full"
+    },
+    "https://www.52pojie.cn/thread-2144300-1-1.html": {
+      "file": "digest-pojie-pojie-www-52pojie-cn-thread-2144300-1-1-87ac97c43e.md",
+      "title": "批量任务的中断续跑：状态落盘、退避重试与 CDP 重连",
+      "source": "pojie",
+      "at": "2026-12-25T05:41:19.584Z",
+      "mode": "full"
     }
   }
 }
