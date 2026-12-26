@@ -4997,6 +4997,27 @@
       "source": "pojie",
       "at": "2026-12-25T05:41:19.584Z",
       "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-copilot-turn-powerpoint-slides-to-video.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-da69c91ae8.md",
+      "title": "微软 Copilot 新功能：将 PowerPoint 幻灯片转化为视频",
+      "source": "windiscover",
+      "at": "2026-12-26T05:36:54.524Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/microsoft-azure-devops-ditch-personal-access-tokens.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-micros-1811ce59f4.md",
+      "title": "微软推动 Azure DevOps 弃用个人访问令牌",
+      "source": "windiscover",
+      "at": "2026-12-26T05:36:54.524Z",
+      "mode": "full"
+    },
+    "https://windiscover.com/posts/windows-11-27h2-legacy-bios-block-unofficial-fix.html": {
+      "file": "digest-windiscover-windiscover-windiscover-com-posts-window-3fd32e7d4e.md",
+      "title": "Windows 11 27H2 禁用 Legacy BIOS 或已有第三方工具绕过",
+      "source": "windiscover",
+      "at": "2026-12-26T05:36:54.525Z",
+      "mode": "full"
     }
   }
 }
